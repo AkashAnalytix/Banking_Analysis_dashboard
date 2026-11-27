@@ -81,7 +81,7 @@ A detailed comparison of transaction types based on:
 - Loan EMI and Transfer are among the major transaction categories by amount.
 
 🖥️ Dashboard Preview
-
+https://github.com/AkashAnalytix/Banking_Analysis_dashboard/blob/main/Banking_analysis.png
 
 "Financial Analysis Dashboard" (Dashboard.png)
 
