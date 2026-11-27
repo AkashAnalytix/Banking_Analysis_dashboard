@@ -82,6 +82,7 @@ A detailed comparison of transaction types based on:
 
 🖥️ Dashboard Preview
 https://github.com/AkashAnalytix/Banking_Analysis_dashboard/blob/main/Banking_analysis.png
+https://github.com/AkashAnalytix/Banking_Analysis_dashboard/blob/main/Banking_report.png
 
 "Financial Analysis Dashboard" (Dashboard.png)
 
